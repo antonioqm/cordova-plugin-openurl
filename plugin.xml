@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin id="cordova-plugin-openurl" version="1.1.0" xmlns="http://apache.org/cordova/ns/plugins/1.0">
+  <name>OpenURL</name>
+  <description>Plugin Cordova moderno para abrir outros apps no iOS e Android com fallback seguro.</description>
+  <license>MIT</license>
+  <keywords>cordova, ios, android, openurl, intent, scheme, testflight</keywords>
+
+  <js-module src="www/OpenURL.js" name="OpenURL">
+    <clobbers target="cordova.plugins.openurl" />
+  </js-module>
+
+  <platform name="ios">
+    <source-file src="src/ios/OpenURL.swift" />
+  </platform>
+
+  <platform name="android">
+    <source-file src="src/android/OpenURL.java" target-dir="src/com/openurl" />
+  </platform>
+</plugin>
